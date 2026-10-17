@@ -24,7 +24,7 @@ layout: default
 
 **Contact: yangyic@NVIDIA.com / yangyichen6666@gmail.com**
 
-**I'm a research scientist at NVIDIA working on agentic coding, with a focus on two problems: long-horizon bug fixing in large, complex repositories and long-running, end-to-end software engineering such as ML engineering, building products from scratch, and autoresearch.**
+**I'm a research scientist at NVIDIA. I work on agentic coding, focusing on ultra long-running, end-to-end software engineering tasks such as ML engineering, building products from scratch, kernel development and optimization, and autoresearch.**
 
 **I received my CS Ph.D. from UIUC (Advisor: Prof. [Heng Ji](http://blender.cs.illinois.edu/hengji.html))**
 
